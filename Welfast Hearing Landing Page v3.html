@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearing Aids | Welfast Hearing | Central Coast & Lake Macquarie</title>
+<meta name="description" content="Independent, personalised hearing aid advice across the Central Coast and Lake Macquarie.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --dark:#073740; --ink:#0d2b33; --muted:#4d6670; --line:#dfe8ea;
+  --tint:#ecf4f3; --gold:#f4b942; --cream:#fff1d6; --ph:#d5e6e6; --white:#fff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Manrope,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.65;font-size:17px}
+h1,h2,h3{margin:0 0 .5em;line-height:1.15;font-weight:800;letter-spacing:-.01em}
+h1{font-size:clamp(2.3rem,5.4vw,3.9rem)}
+h2{font-size:clamp(1.8rem,3.6vw,2.6rem)}
+h3{font-size:1.15rem;font-weight:700;line-height:1.3}
+p{margin:0 0 1em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+section{padding:84px 0}
+.sub{color:var(--muted);max-width:760px}
+.btn{display:inline-block;padding:14px 24px;border-radius:10px;font-weight:700;font-size:.97rem;text-decoration:none;border:2px solid transparent;transition:.2s;cursor:pointer;font-family:inherit}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{filter:brightness(.95)}
+.btn-dark{background:var(--dark);color:#fff}
+.btn-dark:hover{background:#0b4a55}
+.btn-line-w{border-color:#fff;color:#fff}
+.btn-line-w:hover{background:rgba(255,255,255,.12)}
+.btn-line{border-color:var(--dark);color:var(--dark)}
+.btn-line:hover{background:rgba(7,55,64,.06)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+
+/* top nav */
+header{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font-weight:800;font-size:1.2rem;color:var(--dark);text-decoration:none}
+.nav ul{display:flex;gap:34px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-weight:600;font-size:.92rem}
+.nav ul a:hover{color:#0e7c86}
+.nav .btn{padding:11px 20px;font-size:.9rem}
+@media(max-width:860px){.nav ul{display:none}}
+
+/* hero */
+.hero{background:var(--dark);color:#fff;padding:64px 0 72px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.eyebrow{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--gold);margin-bottom:22px}
+.hero h1{color:#fff;margin-bottom:.45em}
+.hero p{color:#d8e8ea;font-size:1.05rem}
+.photo{background:var(--ph);border-radius:20px;display:grid;place-items:center;text-align:center;padding:20px;color:var(--ink);font-weight:700;font-size:.92rem}
+.hero .photo{aspect-ratio:1/.8;min-height:300px}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+
+/* intro band */
+.band{background:var(--tint);padding:48px 0}
+.band-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.band p{margin:0;color:var(--ink)}
+@media(max-width:760px){.band-grid{grid-template-columns:1fr;gap:16px}}
+
+/* types */
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+@media(max-width:940px){.cards3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.cards3{grid-template-columns:1fr}}
+.tcard{border:1px solid var(--line);border-radius:14px;padding:24px;background:#fff}
+.badge{display:inline-block;background:var(--dark);color:#fff;font-weight:800;font-size:.78rem;padding:6px 12px;border-radius:8px;margin-bottom:16px}
+.tcard p{color:var(--muted);font-size:.95rem}
+.tcard .k{font-weight:800;font-size:.85rem;margin:14px 0 6px}
+.tcard ul{margin:0;padding-left:20px;font-size:.92rem}
+.tcard li{margin-bottom:5px}
+
+/* features */
+.dark{background:var(--dark);color:#fff}
+.dark h2{color:#fff}
+.dark .sub{color:#cfe2e4}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 28px;margin-top:44px}
+@media(max-width:860px){.feat{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.feat{grid-template-columns:1fr}}
+.feat div{border-top:3px solid var(--gold);padding-top:22px}
+.feat h3{color:#fff;margin-bottom:6px}
+.feat p{color:#cfe2e4;font-size:.95rem;margin:0}
+
+/* lifestyle */
+.tintbg{background:var(--tint)}
+.cards2{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:36px}
+@media(max-width:760px){.cards2{grid-template-columns:1fr}}
+.lcard{background:#fff;border-radius:14px;padding:28px}
+.lcard p{color:var(--muted);margin:0;font-size:.96rem}
+.callrow{display:flex;gap:28px;align-items:center;justify-content:space-between;margin-top:32px;flex-wrap:wrap}
+.callrow p{margin:0;font-weight:700;max-width:820px}
+
+/* brands */
+.bl{font-weight:800;font-size:.95rem;margin:30px 0 14px}
+.brandgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+@media(max-width:860px){.brandgrid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:520px){.brandgrid{grid-template-columns:repeat(2,1fr)}}
+.brandgrid div{border:1px solid var(--line);border-radius:12px;min-height:84px;display:grid;place-items:center;text-align:center;font-weight:800;padding:12px;color:var(--dark)}
+.note{font-size:.93rem;color:var(--muted);margin:26px 0 20px}
+
+/* models */
+.cards4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:36px}
+@media(max-width:980px){.cards4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.cards4{grid-template-columns:1fr}}
+.mcard{background:#fff;border-radius:14px;padding:12px 12px 22px}
+.mcard .photo{aspect-ratio:1/1;border-radius:10px;margin-bottom:16px;font-size:.8rem}
+.mcard h3{padding:0 6px;font-size:1.05rem}
+.mcard p{padding:0 6px;margin:0;color:var(--muted);font-size:.93rem}
+
+/* model tabs */
+.mtabs{display:flex;flex-wrap:wrap;gap:10px;margin:32px 0 24px}
+.mtab{border:2px solid var(--dark);background:transparent;color:var(--dark);font-family:inherit;font-weight:800;font-size:.92rem;padding:10px 18px;border-radius:10px;cursor:pointer}
+.mtab[aria-selected="true"]{background:var(--dark);color:#fff}
+.mpanel[hidden]{display:none}
+.mpanel .cards4{margin-top:0}
+.mcard .photo{aspect-ratio:1/.7}
+
+/* choose */
+.choose{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+@media(max-width:860px){.choose{grid-template-columns:1fr;gap:32px}}
+.cream{background:var(--cream);border-radius:12px;padding:22px 24px;font-weight:700;margin-top:24px}
+.clist div{padding:18px 0;border-bottom:1px solid var(--line)}
+.clist div:first-child{padding-top:0}
+.clist div:last-child{border:0}
+.clist strong{display:block;margin-bottom:2px}
+.clist span{color:var(--muted);font-size:.96rem}
+
+/* why */
+.why3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
+@media(max-width:860px){.why3{grid-template-columns:1fr}}
+.wcard{background:#fff;color:var(--ink);border-radius:14px;padding:28px}
+.wcard p{color:var(--muted);font-size:.96rem;margin:0}
+.pills{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}
+@media(max-width:620px){.pills{grid-template-columns:1fr}}
+.pills div{background:var(--gold);color:var(--ink);font-weight:800;font-size:1.15rem;text-align:center;border-radius:14px;padding:24px}
+
+/* service */
+.center{text-align:center}
+.center .sub{margin:0 auto 28px}
+.center .btns{justify-content:center}
+
+/* faq */
+.faq{max-width:820px;margin:36px auto 0}
+details{border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin-bottom:14px;background:#fff}
+summary{font-weight:800;cursor:pointer}
+details p{margin:12px 0 0;color:var(--muted);font-size:.97rem}
+
+footer{background:var(--dark);color:#cfe2e4;text-align:center;padding:36px 0}
+footer b{display:block;color:#fff;font-size:1.05rem;margin-bottom:2px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">Welfast Hearing</a>
+    <nav aria-label="Main"><ul>
+      <li><a href="#styles">Styles</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#brands">Brands</a></li>
+      <li><a href="#why">Why Welfast</a></li>
+      <li><a href="#faqs">FAQs</a></li>
+    </ul></nav>
+    <a class="btn btn-dark" href="#appointment">Request an Appointment</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Hearing Aids · Central Coast &amp; Lake Macquarie</div>
+      <h1>Ready to Find the Right Hearing Aids?</h1>
+      <p>Choosing hearing aids is an important step towards improving everyday communication. Whether you want to follow conversations more comfortably, enjoy social activities or hear more clearly at work, finding suitable hearing technology starts with understanding your individual needs.</p>
+      <div class="btns">
+        <a class="btn btn-gold" href="#appointment">Free Hearing Aid Trial</a>
+        <a class="btn btn-line-w" href="#clinics">Find a Clinic Near You</a>
+      </div>
+    </div>
+    <div class="photo">[HERO PHOTO: audiologist fitting a client's hearing aid]</div>
+  </div>
+</section>
+
+<!-- INTRO BAND -->
+<div class="band">
+  <div class="wrap band-grid">
+    <p>At Welfast Hearing, we provide personalised hearing aid solutions across the Central Coast and Lake Macquarie. As an independent hearing care provider, we help you explore different hearing aid styles, technologies and manufacturers based on your hearing assessment, lifestyle, preferences and budget.</p>
+    <p>Whether you are considering hearing aids for the first time or looking to upgrade your current devices, our team can guide you through the available options.</p>
+  </div>
+</div>
+
+<!-- STYLES -->
+<section id="styles">
+  <div class="wrap">
+    <h2>Explore Different Types of Hearing Aids</h2>
+    <p class="sub">Hearing aids are available in different styles, each offering different levels of visibility, comfort, handling and functionality. Understanding these options can help you discuss suitable devices with your audiologist.</p>
+    <div class="cards3" id="types"></div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features" class="dark">
+  <div class="wrap">
+    <h2>Understanding Modern Hearing Aid Features and Technology</h2>
+    <p class="sub">Modern digital hearing aids offer features designed to support communication and make everyday listening more convenient. Available technology varies between manufacturers and models. Some features to consider include:</p>
+    <div class="feat">
+      <div><h3>Speech Enhancement</h3><p>Helps prioritise speech signals in suitable listening environments.</p></div>
+      <div><h3>Background Noise Management</h3><p>Helps manage unwanted surrounding sounds when listening in busy environments.</p></div>
+      <div><h3>Bluetooth Connectivity</h3><p>Allows compatible hearing aids to connect with smartphones, televisions and other devices.</p></div>
+      <div><h3>Rechargeable Batteries</h3><p>Provides convenient charging without the need for regular disposable battery replacement.</p></div>
+      <div><h3>Directional Microphones</h3><p>Can prioritise sounds coming from particular directions, such as someone speaking in front of you.</p></div>
+      <div><h3>Smartphone Applications</h3><p>Compatible apps may allow users to adjust volume, change settings and manage listening programmes.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- LIFESTYLE -->
+<section class="tintbg">
+  <div class="wrap">
+    <h2>Which Hearing Aid Features Suit Your Lifestyle?</h2>
+    <p class="sub">Your daily activities and listening environments can influence which hearing aid features may be useful. Whether you're spending time at home, attending social gatherings or enjoying outdoor activities, the right technology can support your everyday listening needs.</p>
+    <div class="cards2">
+      <div class="lcard"><h3>Everyday Listening at Home</h3><p>If you spend most of your time at home, comfortable hearing aids with easy-to-use controls can make everyday listening more convenient. Bluetooth connectivity may also help you connect compatible hearing aids to your smartphone or television.</p></div>
+      <div class="lcard"><h3>Social Gatherings and Busy Environments</h3><p>If you regularly attend family gatherings, meetings or restaurants, speech enhancement, directional microphones and background noise management may help you follow conversations in different listening environments.</p></div>
+      <div class="lcard"><h3>Outdoor Activities and an Active Lifestyle</h3><p>For walking, gardening or travelling, consider hearing aids with a comfortable, secure fit and convenient features such as rechargeable batteries. Some models also offer moisture and dust protection for added convenience.</p></div>
+      <div class="lcard"><h3>Discreet Hearing Aid Preferences</h3><p>If you prefer less visible hearing aids, Completely-in-Canal (CIC) and Invisible-in-Canal (IIC) styles sit inside the ear canal. Smaller Receiver-in-Canal (RIC) and In-the-Ear (ITE) options may also be worth considering, depending on your hearing requirements and ear anatomy.</p></div>
+    </div>
+    <div class="callrow">
+      <p>The most suitable hearing aids depend on your hearing assessment, comfort, ear anatomy and personal preferences. Our audiologists can help you compare available styles and features.</p>
+      <a class="btn btn-dark" href="#appointment">Talk to an Audiologist</a>
+    </div>
+  </div>
+</section>
+
+<!-- BRANDS -->
+<section id="brands">
+  <div class="wrap">
+    <h2>Explore Hearing Aid Brands at Welfast Hearing</h2>
+    <p class="sub">Different hearing aid manufacturers offer their own approaches to sound processing, connectivity, design and user experience. At Welfast Hearing, our independent approach allows us to explore options from multiple established manufacturers rather than focusing on a single brand.</p>
+    <div class="bl">Our hearing aid manufacturer range includes:</div>
+    <div class="brandgrid">
+      <div>ReSound</div><div>Beltone</div><div>Oticon</div><div>Bernafon</div><div>Widex</div>
+      <div>Signia</div><div>Phonak</div><div>Unitron</div><div>Starkey</div>
+    </div>
+    <p class="note">Brand availability, models and features may vary. Speak with our team to learn more about the hearing aid options currently available.</p>
+    <a class="btn btn-line" href="#brands">Explore Our Hearing Aid Manufacturers</a>
+  </div>
+</section>
+
+<!-- MODELS -->
+<section class="tintbg">
+  <div class="wrap">
+    <h2>Explore Featured Hearing Aid Models</h2>
+    <p class="sub">Different manufacturers offer hearing aids designed around different preferences, styles and technology requirements. Explore some of the models available to discuss with our team.</p>
+    <div class="mtabs" id="mtabs" role="tablist"></div>
+    <div id="mpanels"></div>
+    <div class="btns" style="margin-top:32px"><a class="btn btn-dark" href="#appointment">Discuss Your Shortlist With an Audiologist</a></div>
+    <p class="note" style="margin:22px 0 0">The suitability of each model depends on your hearing assessment, ear anatomy, lifestyle and preferences. Contact our team to discuss current availability and fitting options.</p>
+  </div>
+</section>
+
+<!-- HOW TO CHOOSE -->
+<section>
+  <div class="wrap choose">
+    <div>
+      <h2>How to Choose the Right Hearing Aids</h2>
+      <p class="sub">Choosing hearing aids involves more than selecting a particular brand or style. Your audiologist considers several factors before recommending suitable options.</p>
+      <div class="cream">The most expensive hearing aid is not automatically the most suitable. The goal is to find technology that meets your hearing requirements and everyday needs.</div>
+    </div>
+    <div class="clist">
+      <div><strong>Hearing assessment results</strong><span>The type and degree of hearing loss help determine appropriate hearing aid options.</span></div>
+      <div><strong>Daily listening environments</strong><span>Consider whether you experience difficulties at home, work, restaurants or social gatherings.</span></div>
+      <div><strong>Comfort and fit</strong><span>Your devices should feel comfortable and remain secure during everyday activities.</span></div>
+      <div><strong>Handling and maintenance</strong><span>Consider how easily you can insert, remove, clean and charge your hearing aids.</span></div>
+      <div><strong>Features and connectivity</strong><span>Decide whether Bluetooth, rechargeable batteries or other features are important to you.</span></div>
+      <div><strong>Budget</strong><span>Understand the initial cost, applicable funding options, warranty conditions and ongoing support.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why" class="dark">
+  <div class="wrap">
+    <h2>Why Choose Welfast Hearing?</h2>
+    <p class="sub">From choosing your first pair to adjusting the hearing aids you already wear, our audiologists help you make decisions based on your hearing, daily routine and budget.</p>
+    <div class="why3">
+      <div class="wcard"><h3>Independent advice across brands</h3><p>Compare hearing aids from multiple manufacturers and understand why particular styles or features may suit your needs.</p></div>
+      <div class="wcard"><h3>A fitting tailored to your hearing</h3><p>Your audiologist programmes the devices using your assessment results, checks how they fit and shows you how to use and care for them.</p></div>
+      <div class="wcard"><h3>Local support after your fitting</h3><p>Get help with adjustments, maintenance and servicing. If you already wear hearing aids, bring them to your appointment and tell us what you'd like to improve.</p></div>
+    </div>
+    <div class="pills"><div>60-day money-back guarantee</div><div>Up to 4 years of warranty coverage</div></div>
+  </div>
+</section>
+
+<!-- SERVICE AREA -->
+<section id="clinics" class="tintbg center">
+  <div class="wrap">
+    <h2>Hearing Aid Services Across the Central Coast and Lake Macquarie</h2>
+    <p class="sub">Welfast Hearing provides hearing assessments, personalised hearing aid recommendations, fittings and ongoing support across the Central Coast and Lake Macquarie.</p>
+    <div class="btns">
+      <a class="btn btn-dark" id="appointment" href="#appointment">Request a Hearing Aid Appointment</a>
+      <a class="btn btn-line" href="#clinics">Find Your Nearest Welfast Hearing Clinic</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faqs">
+  <div class="wrap">
+    <h2 style="text-align:center">Frequently Asked Questions About Hearing Aids</h2>
+    <div class="faq">
+      <details open><summary>Which hearing aids are best for everyday use?</summary><p>The best hearing aids depend on your hearing needs, lifestyle, comfort and budget. BTE and RIC styles are popular options, but an audiologist can help identify suitable devices following a hearing assessment.</p></details>
+      <details open><summary>How much do hearing aids cost in Australia?</summary><p>Hearing aid prices vary depending on the manufacturer, technology, features and fitting services. Contact Welfast Hearing to discuss available options, pricing and applicable funding arrangements.</p></details>
+      <details open><summary>Can hearing aids help with background noise?</summary><p>Modern hearing aids include features such as directional microphones and noise management technology to support speech understanding in different environments. Results vary depending on the device and individual hearing needs.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap"><b>Welfast Hearing</b>Central Coast &amp; Lake Macquarie</div></footer>
+
+<script>
+const types=[
+ ["BTE","Behind-the-Ear (BTE) Hearing Aids","Behind-the-Ear (BTE) hearing aids have an electronic unit that sits behind the ear and connects to an earpiece or custom earmould inside the ear canal.",["Generally easier to handle than smaller in-ear devices.","Available with different earmould options.","Suitable configurations are available for a range of hearing requirements."]],
+ ["RIC","Receiver-in-Canal (RIC) Hearing Aids","Receiver-in-Canal (RIC) hearing aids have a small housing behind the ear, connected to a receiver positioned inside the ear canal through a thin wire. Their slim design offers a balance between discreet appearance and modern functionality.",["Lightweight and relatively discreet.","Available with different receiver and dome configurations.","Many models offer Bluetooth and rechargeable options."]],
+ ["ITE","In-the-Ear (ITE) Hearing Aids","In-the-Ear (ITE) hearing aids are custom-made to fit within the outer portion of the ear. Their electronic components are contained within a single shell.",["Custom-made to fit the individual's ear.","No separate housing behind the ear.","Controls may be easier to access than on smaller in-canal devices."]],
+ ["ITC","In-the-Canal (ITC) Hearing Aids","In-the-Canal (ITC) hearing aids are custom-fitted devices that sit partly inside the ear canal, with a portion remaining visible near the opening.",["Smaller appearance than many ITE styles.","Custom-moulded for the individual's ear.","Handling and suitability depend on the device and the user's needs."]],
+ ["CIC","Completely-in-Canal (CIC) Hearing Aids","Completely-in-Canal (CIC) hearing aids fit deeper inside the ear canal, making them less noticeable than larger hearing aid styles.",["Small, custom-made design.","Less visible when worn.","Smaller components may require more careful handling."]],
+ ["IIC","Invisible-in-Canal (IIC) Hearing Aids","Invisible-in-Canal (IIC) hearing aids are designed to sit deep inside the ear canal, making them among the least visible hearing aid styles.",["Very discreet appearance.","Custom-fitted to the ear canal.","Suitability depends on ear anatomy, hearing requirements and handling ability."]]
+];
+document.getElementById('types').innerHTML=types.map(t=>
+ `<article class="tcard"><span class="badge">${t[0]}</span><h3>${t[1]}</h3><p>${t[2]}</p><div class="k">Key considerations</div><ul>${t[3].map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+
+const brandModels={"Oticon": [["Oticon Intent", "A rechargeable receiver-in-canal hearing aid. Intent 1 and 2 use 4D Sensor technology to adapt sound processing to the listening situation."], ["Oticon Reveal", "A rechargeable miniRITE hearing aid with Dual AI processing designed to balance speech and surrounding sounds."], ["Oticon Zeal", "A discreet in-the-ear hearing aid designed for people who prefer a less visible option."]], "Phonak": [["Phonak Audéo EON Sphere", "A rechargeable hearing aid with AI-based processing designed to help separate speech from background noise in settings such as cafés and group conversations."], ["Phonak Audéo Infinio Ultra Sphere", "A rechargeable hearing aid with Spheric Speech Clarity 2.0, designed to separate speech from competing noise. It also supports the myPhonak app."], ["Phonak Audéo Lumity", "A hearing aid range with speech-focused features and streaming from compatible phones. Ask about rechargeable and replaceable-battery options."]], "ReSound": [["ReSound Nexia", "A hearing aid range that includes a compact rechargeable receiver-in-ear option. Ask about compatible phone streaming and Auracast broadcast audio."], ["ReSound Vivia", "A range that includes a compact rechargeable model. Selected technology levels use AI-based processing designed to help you focus on speech in background noise."]], "Signia": [["Signia Pure Charge&Go BCT IX", "A rechargeable receiver-in-canal hearing aid with Bluetooth Classic for calls and audio streaming from compatible devices."], ["Signia Pure Charge&Go IX", "A rechargeable receiver-in-canal hearing aid with technology designed to help you follow group conversations as speakers change."], ["Signia Pure Charge&Go MaX", "A rechargeable hearing aid that adapts its sound processing as your surroundings change. It supports Bluetooth Classic and LE Audio on compatible devices."], ["Signia Silk Charge&Go IX", "An instant-fit, rechargeable in-the-canal hearing aid."], ["Signia Active Mini IX", "A compact, ready-to-wear hearing aid with a design inspired by wireless earbuds."], ["Signia Styletto IX", "A slim hearing aid with a distinctive design and rechargeable charging case."]], "Starkey": [["Starkey Edge AI", "A hearing aid range with AI-based sound processing and rechargeable options. Ask which styles support Bluetooth LE Audio and the My Starkey app."], ["Starkey Omega AI", "A hearing aid range featuring DNN 360 directional processing, designed to adapt to speech, background noise and movement."]], "Widex": [["Widex Allure", "A hearing aid range with rechargeable receiver-in-canal, behind-the-ear and custom in-the-ear options."], ["Widex Allure AI", "A rechargeable receiver-in-canal hearing aid with Clarity Boost, which you can activate for extra listening support in noisy situations."]], "Beltone": [["Beltone Envision", "A hearing aid range with rechargeable receiver-in-ear options and the Beltone HearMax app for adjusting settings from a compatible phone."], ["Beltone Serene", "A hearing aid range with a compact rechargeable microRIE model and receiver-in-ear options that use replaceable batteries."]], "Bernafon": [["Bernafon Encanta", "A hearing aid range with several technology levels. Compare options based on where you listen most often, from quiet conversations at home to busier social settings."], ["Bernafon Revita", "A hearing aid range that includes a rechargeable miniRITE option, with a small housing behind the ear and a receiver in the ear canal."]], "Unitron": [["Unitron Smile", "A hearing aid range that includes the rechargeable Moxi S-R receiver-in-canal model and the rechargeable Insera S-R custom in-ear model."], ["Unitron Vivante", "A hearing aid range that includes the Moxi V-312 receiver-in-canal model with direct connectivity and the Stride V-M behind-the-ear model. Both use replaceable batteries."]]};
+const bn=Object.keys(brandModels),mt=document.getElementById('mtabs'),mp=document.getElementById('mpanels');
+const esc=s=>s.replace(/&/g,'&amp;');
+bn.forEach((n,i)=>{
+ const b=document.createElement('button');b.className='mtab';b.role='tab';b.textContent=n;b.id='mt'+i;
+ b.setAttribute('aria-selected',i===0);b.setAttribute('aria-controls','mp'+i);b.onclick=()=>showBrand(i);mt.appendChild(b);
+ const p=document.createElement('div');p.className='mpanel';p.id='mp'+i;p.role='tabpanel';p.hidden=i!==0;
+ p.innerHTML='<h3 style="margin-bottom:16px">'+n+' Hearing Aids</h3><div class="cards4">'+brandModels[n].map(m=>'<div class="mcard"><div class="photo">[PRODUCT PHOTO: '+esc(m[0])+']</div><h3>'+esc(m[0])+'</h3><p>'+esc(m[1])+'</p></div>').join('')+'</div>';
+ mp.appendChild(p);
+});
+function showBrand(k){bn.forEach((_,i)=>{document.getElementById('mt'+i).setAttribute('aria-selected',i===k);document.getElementById('mp'+i).hidden=i!==k;});}
+</script>
+</body>
+</html>
